@@ -11,7 +11,7 @@ const prisma = new PrismaClient({
 const fsData = fs.readFileSync('./config/data.txt', 'utf8')
 
 if (!fs.existsSync('./.env')) {
-    console.log('no .env file found, copy .env.exaple')
+    console.log('no .env file found, copy .env.example')
     process.exit(1)
 }
 
