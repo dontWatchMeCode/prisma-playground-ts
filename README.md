@@ -1,7 +1,7 @@
 # Prisma Playground
 
-A Prisma sandbox for MySQL, written in TypeScript. The schema and the query code live in
-`source/`. Edit your working copies in the ignored `config/` and `prisma/` directories.
+A Prisma sandbox for MySQL, written in TypeScript. `source/` holds an empty schema
+and a `run()` stub. Edit your working copies in `config/` and `prisma/`.
 
 ## Run
 
@@ -21,6 +21,8 @@ npm start
 `config/db.ts`.
 
 `npm run pull` introspects an existing MySQL database into `prisma/schema.prisma` and
-regenerates the client. `npm run studio` opens Prisma Studio, `npm run watch` restarts on
-changes to `index.ts`, and `npm run remove` deletes the working directories so the next start copies
-them fresh from `source/`.
+regenerates the client. `npm run studio` opens Prisma Studio, and `npm run watch`
+restarts on changes to `index.ts`.
+
+`npm run remove` deletes `config/` and `prisma/`. Run `npm run backup` first to copy
+them to a timestamped folder under `backup/`.
